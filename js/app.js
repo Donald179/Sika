@@ -169,7 +169,6 @@
       nav.map((item) => navButton(item, ui.view)).join("") +
       '<div class="sidebar-card"><div class="row" style="font-weight:700;font-size:13px">' +
       icon("sparkles", 16) +
-      ' Sika IA</div><p>Calculs hors ligne. L\'explication de l\'assistant nécessite une connexion.</p><button data-action="navigate" data-view="sika">Ouvrir l\'assistant ' +
       icon("chevronRight", 14) +
       "</button></div></aside>" +
       '<main class="main">' +
